@@ -9,4 +9,4 @@ import retrofit2.http.POST;
 public interface AuthApi {
     @POST("api/auth/login")  // ← URL эндпоинта
     Call<LoginResponse> login(@Body LoginRequest request);  // ← тело запроса
-}
+}//

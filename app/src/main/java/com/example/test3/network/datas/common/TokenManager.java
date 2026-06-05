@@ -38,5 +38,5 @@ public class TokenManager {
     // Проверить, авторизован ли пользователь
     public boolean isLoggedIn() {
         return getToken() != null;
-    }
+    }//
 }

@@ -21,4 +21,4 @@ public class activity_news extends AppCompatActivity {
             return insets;
         });
     }
-}
+}//

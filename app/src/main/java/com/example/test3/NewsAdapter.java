@@ -52,4 +52,4 @@ public class NewsAdapter extends RecyclerView.Adapter<NewsAdapter.NewsViewHolder
             tvDate = itemView.findViewById(R.id.tvDate);
         }
     }
-}
+}//

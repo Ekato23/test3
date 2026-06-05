@@ -84,5 +84,6 @@ public class ApiService {
     public interface LoginCallback {
         void onSuccess(LoginResponse response);
         void onError(Throwable error);
+        //
     }
 }
